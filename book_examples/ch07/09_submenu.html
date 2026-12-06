@@ -12,24 +12,24 @@
             color: white;
         }
         ul {
-            list-style-type: none; 
+            list-style-type: none;
         }
         a {
             text-decoration: none;
             color: white;
             display: block;
             padding: .5em 1em;
-            
+
         }
         a:hover, a:focus {
             text-decoration: underline;
         }
         .menu {
-            display: flex; 
+            display: flex;
             justify-content: space-around;
         }
         .menu li:has(.submenu) {
-            position: relative;
+            position: absolute;
             &:hover > .submenu {
                 display: block;
             }
@@ -43,7 +43,7 @@
         }
     </style>
 </head>
-	
+
 <body>
     <header>
         <h1>San Joaquin Valley Town Hall</h1>
@@ -57,7 +57,7 @@
                     <li><a href="#">History</a></li>
                     <li><a href="#">Our Staff</a></li>
                 </ul>
-            </li> 
+            </li>
         </ul>
     </nav>
     <main>
