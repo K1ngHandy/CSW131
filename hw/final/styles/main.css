@@ -1,11 +1,11 @@
 /* theme colors */
 :root {
-    --dark: #440044;
+    --dark: #450045;
     --medium: #330033;
     --light: #c3c3c3;
 
-    --dark_menu: black;
-    --light_menu: white;
+    --dark_menu: rgb(45, 45, 45);
+    --light_menu: lightsteelblue;
 }
 
 /* reset */
@@ -43,10 +43,14 @@ h1 {
 
 h2 {
     font-size: 135%;
+    font-weight: bold;
+    color: var(--dark);
 }
 
 h3 {
     font-size: 120%;
+    color: var(--medium);
+    margin-left: 30px;
 }
 
 li,
@@ -77,7 +81,7 @@ header {
     & img {
         float: left;
         margin: 0.3em 3em 0.3em 0;
-        width: clamp(45px, 10%, 75px)
+        width: clamp(45px, 10%, 81px);
     }
 
     & h2 {
@@ -107,9 +111,9 @@ section {
 }
 
 aside {
-    flex-basis: 39%;
+    flex-basis: 36%;
     position: sticky;
-    top: 45px;
+    top: 63px;
     background-color: var(--light);
     height: fit-content;
     padding: 1em 1.5em;
