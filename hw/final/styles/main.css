@@ -1,10 +1,10 @@
 /* theme colors */
 :root {
-    --dark: #450045;
-    --medium: #330033;
+    --dark: #330033;
+    --medium: #964539;
     --light: #c3c3c3;
 
-    --dark_menu: rgb(45, 45, 45);
+    --dark_menu: rgb(75, 75, 75);
     --light_menu: lightsteelblue;
 }
 
@@ -17,6 +17,7 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--light);
     font-size: calc(90% + 0.3vw);
     line-height: 1.5;
     width: min(90%, 1024px);
@@ -38,7 +39,8 @@ ul {
 }
 
 h1 {
-    font-size: 150%;
+    font-size: 180%;
+    color: var(--medium);
 }
 
 h2 {
@@ -51,6 +53,10 @@ h3 {
     font-size: 120%;
     color: var(--medium);
     margin-left: 30px;
+}
+
+img {
+    border-radius: 24px;
 }
 
 li,
@@ -92,6 +98,7 @@ header {
 
     & h3 {
         font-style: italic;
+        color: var(--dark);
         padding-bottom: 1em;
     }
 }
@@ -108,13 +115,18 @@ section {
     & img {
         width: min(100%, 540px);
     }
+
+    & p {
+        text-indent: 1.5em;
+    }
 }
 
 aside {
     flex-basis: 36%;
     position: sticky;
     top: 63px;
-    background-color: var(--light);
+    background-color: var(--light_menu);
+    border: solid 2.4px var(--dark_menu);
     height: fit-content;
     padding: 1em 1.5em;
     margin: 1em 0 1em 1.5em;
@@ -142,6 +154,7 @@ footer {
 
 .navbar {
     background-color: var(--dark_menu);
+    border-radius: 24px;
 
     & a {
         display: block;
@@ -194,4 +207,8 @@ footer {
     background-color: var(--dark_menu);
     width: 180%;
     display: none;
+}
+
+.species-page .menu>li:not(:first-child) {
+    visibility: hidden;
 }
