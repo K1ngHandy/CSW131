@@ -42,19 +42,19 @@ header {
         width: clamp(40px, 10%, 80px);    /* native width: 80px */
     }
     & h2 {
-        font-size: 225%; 
+        font-size: 225%;
         color: var(--medium);
         padding: 0;
     }
-    & h3 { 
-        font-style: italic; 
+    & h3 {
+        font-style: italic;
         padding-bottom: 1em;
     }
 }
 
 /* the styles for the main content */
-main { 
-    display: flex; 
+main {
+    display: flex;
     padding-bottom: .5em;
 }
 
@@ -70,7 +70,7 @@ aside {
     height: fit-content;
     padding: 1em 1.5em;
     margin: 1em 0 1em 1.5em;
-    border-radius: 25px;    
+    border-radius: 25px;
     & h2 { padding: 0; }
     & h3 { color: var(--dark); }
 }
@@ -89,22 +89,22 @@ footer {
 .navbar {
     background-color: var(--dark_menu);
     & a {
-        display: block; 
+        display: block;
         padding: .25em 1em;
         margin: .25em;
-        text-decoration: none; 
+        text-decoration: none;
         color: var(--light_menu);
     }
-    & a:hover, a:focus { 
+    & a:hover, a:focus {
         text-decoration: underline;
     }
-    & a.current { 
+    & a.current {
         border: 2px solid;
         border-radius: 10px;
         text-decoration: none;
     }
-    & ul { 
-        list-style-type: none; 
+    & ul {
+        list-style-type: none;
         margin: 0;
         padding: 0;
     }
@@ -118,9 +118,9 @@ footer {
 /*** submenu styles ***/
 .menu li:has(.submenu) {
     position: relative;
-    & small { 
+    & small {
         margin-left: .25em;   /* add space for arrow */
-    }  
+    }
     &:hover > .submenu {
         display: block;
     }
@@ -131,5 +131,5 @@ footer {
     color: var(--light_menu);
     background-color: var(--dark_menu);
     width: 175%;
-    display: none; 
+    display: none;
 }
